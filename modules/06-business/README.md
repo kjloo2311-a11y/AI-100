@@ -1,0 +1,11 @@
+# business
+- [ ] Business plans
+- [ ] Market research
+- [ ] Competitors
+- [ ] SWOT
+- [ ] Business models
+- [ ] Pricing
+- [ ] Surveys
+- [ ] Validation
+- [ ] MVP
+- [ ] Proposals

@@ -1,0 +1,11 @@
+# career
+- [ ] CV
+- [ ] Cover letter
+- [ ] Interview practice
+- [ ] Job analysis
+- [ ] Skills audit
+- [ ] Portfolio
+- [ ] LinkedIn
+- [ ] Career planning
+- [ ] Introduction
+- [ ] Interview prep

@@ -1,0 +1,11 @@
+# finance
+- [ ] Statements
+- [ ] Cash flow
+- [ ] Budgeting
+- [ ] Ratios
+- [ ] Costs
+- [ ] Company research
+- [ ] Risk
+- [ ] Valuation
+- [ ] Dashboard
+- [ ] Scenarios

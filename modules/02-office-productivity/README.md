@@ -1,0 +1,11 @@
+# office-productivity
+- [ ] Excel formulas
+- [ ] Data cleaning
+- [ ] Pivot tables
+- [ ] Word
+- [ ] Slides
+- [ ] PDF analysis
+- [ ] Meeting notes
+- [ ] Email
+- [ ] Reports
+- [ ] File organization

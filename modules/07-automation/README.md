@@ -1,0 +1,11 @@
+# automation
+- [ ] Reports
+- [ ] Classification
+- [ ] Extraction
+- [ ] OCR
+- [ ] Workflows
+- [ ] Agents
+- [ ] MCP
+- [ ] Tasks
+- [ ] Notifications
+- [ ] Knowledge bases

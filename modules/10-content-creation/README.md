@@ -1,0 +1,11 @@
+# content-creation
+- [ ] Copywriting
+- [ ] Posters
+- [ ] Video scripts
+- [ ] Storyboards
+- [ ] Brand stories
+- [ ] Product descriptions
+- [ ] Social posts
+- [ ] Animation
+- [ ] Trailers
+- [ ] Campaigns

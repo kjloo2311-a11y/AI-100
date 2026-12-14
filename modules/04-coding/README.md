@@ -1,0 +1,11 @@
+# coding
+- [ ] HTML
+- [ ] CSS
+- [ ] JavaScript
+- [ ] Python
+- [ ] SQL
+- [ ] Debugging
+- [ ] APIs
+- [ ] Refactoring
+- [ ] Testing
+- [ ] Documentation

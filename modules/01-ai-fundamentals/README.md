@@ -1,0 +1,11 @@
+# ai-fundamentals
+- [ ] AI basics
+- [ ] Prompt engineering
+- [ ] Context engineering
+- [ ] AGENTS.md
+- [ ] Install skills
+- [ ] Create skills
+- [ ] Research
+- [ ] Fact checking
+- [ ] Token optimization
+- [ ] NexBite application
